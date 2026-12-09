@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question about the SDK (MoeLog.js)
+    url: https://github.com/Moe-Corp/MoeLog.js/discussions/categories/q-a
+    about: Questions go to Discussions, not issues.
+  - name: Question about the server (MoeLog.server)
+    url: https://github.com/Moe-Corp/MoeLog.server/discussions/categories/q-a
+    about: Questions go to Discussions, not issues.
+  - name: Security vulnerability
+    url: https://github.com/Moe-Corp/MoeLog.js/security/policy
+    about: Report it privately, never in a public issue.

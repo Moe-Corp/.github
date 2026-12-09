@@ -1,0 +1,58 @@
+name: Bug report
+description: Something does not work as documented.
+title: "bug: "
+labels: ["type: bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Search the existing issues first, closed ones included.
+        A question is not a bug: ask it in the repository's Discussions, under Q&A.
+        A security problem is not a bug report either: report it privately, as SECURITY.md explains.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The package version, image tag or commit.
+      placeholder: "@moecorp/moelog-node 0.0.2-alpha.3"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Runtime and its version, and the operating system.
+      placeholder: "Node 24.11.0 on Ubuntu 24.04"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: The smallest code or steps that trigger the bug. A link to a repository or a single file is ideal.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Paste errors and logs as text, not as screenshots.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Only once so far
+    validations:
+      required: true
