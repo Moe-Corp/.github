@@ -6,7 +6,7 @@ that does not have its own copy of one of these files uses the one here.
 | File | Purpose |
 |---|---|
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributor Covenant 2.1 |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How contributions are taken: issues and ideas welcome, code pull requests not accepted |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to report bugs, propose ideas and open pull requests |
 | [SECURITY.md](SECURITY.md) | How to report a vulnerability, response time, supported versions |
 | [SUPPORT.md](SUPPORT.md) | Where questions go |
 | [TRADEMARK.md](TRADEMARK.md) | What you can and cannot do with the MoeLog name and logo |

@@ -20,6 +20,6 @@ npm i @moecorp/moelog-node
 
 **Status: alpha.** The wire protocol (MLWP) can still change between releases.
 
-Questions and ideas go to each repository's Discussions. Read [how we take contributions](https://github.com/Moe-Corp/.github/blob/main/CONTRIBUTING.md)
-before opening a pull request, and report vulnerabilities
-[privately](https://github.com/Moe-Corp/.github/blob/main/SECURITY.md).
+Questions and ideas go to each repository's Discussions. Pull requests are welcome: read
+[how we take contributions](https://github.com/Moe-Corp/.github/blob/main/CONTRIBUTING.md) first,
+and report vulnerabilities [privately](https://github.com/Moe-Corp/.github/blob/main/SECURITY.md).

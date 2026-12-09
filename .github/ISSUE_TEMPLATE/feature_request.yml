@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Code pull requests are not accepted (see CONTRIBUTING.md). A good proposal is implemented by the maintainer, and you are credited.
+        Search the existing issues first. If you would like to implement it yourself, say so below: the approach gets agreed here before the pull request (see CONTRIBUTING.md).
   - type: textarea
     id: problem
     attributes:
@@ -26,3 +26,12 @@ body:
     attributes:
       label: Alternatives
       description: Workarounds you use today, or other solutions you considered.
+  - type: dropdown
+    id: implement
+    attributes:
+      label: Would you like to implement it?
+      options:
+        - "No"
+        - Yes, once the approach is agreed
+    validations:
+      required: true
