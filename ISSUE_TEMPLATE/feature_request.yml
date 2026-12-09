@@ -1,0 +1,28 @@
+name: Feature request
+description: A concrete proposal. Ideas that are still loose belong in Discussions, under Ideas.
+title: "feat: "
+labels: ["type: feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Code pull requests are not accepted (see CONTRIBUTING.md). A good proposal is implemented by the maintainer, and you are credited.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you are trying to do, and what gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: The proposal
+      description: What you would like to happen. Include an API sketch if it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Workarounds you use today, or other solutions you considered.
